@@ -89,6 +89,10 @@ USE_I18N = True
 USE_TZ = True
 
 STATIC_URL = "static/"
+
+# Django's default ("same-origin") sends no Referer to other sites. OpenStreetMap's tile
+# servers require one and answer "Access blocked" without it, which breaks the map page.
+SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 REST_FRAMEWORK = {
