@@ -1,0 +1,10 @@
+.git
+.venv
+contexto
+data/raw
+db.sqlite3
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.DS_Store

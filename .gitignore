@@ -19,3 +19,8 @@ dist/
 .DS_Store
 .idea/
 .vscode/
+
+# Downloaded source data (re-downloaded by geocode_stations)
+data/raw/
+.pytest_cache/
+.ruff_cache/
