@@ -61,7 +61,18 @@ class RoutePlanView(APIView):
         payload["map_url"] = request.build_absolute_uri(
             f"{reverse('fuel_routes:route-map')}?{query}"
         )
-        return Response(payload)
+        # Totals first, the long route geometry last, so the response reads top-down.
+        order = [
+            "summary",
+            "meta",
+            "map_url",
+            "start",
+            "finish",
+            "assumptions",
+            "fuel_stops",
+            "route",
+        ]
+        return Response({key: payload[key] for key in order})
 
 
 def route_map_view(request: HttpRequest):

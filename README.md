@@ -63,8 +63,6 @@ Response (shortened):
 
 ```json
 {
-  "start":  {"query": "Chicago, IL", "latitude": 41.83705, "longitude": -87.68494, "source": "local_places"},
-  "finish": {"query": "Denver, CO",  "latitude": 39.76185, "longitude": -104.88111, "source": "local_places"},
   "summary": {
     "distance_miles": 1002.7,
     "duration_hours": 17.8,
@@ -74,6 +72,10 @@ Response (shortened):
     "number_of_stops": 5,
     "stations_considered": 202
   },
+  "meta": {"cached": false, "external_api_calls": 1, "external_api_calls_by_service": {"osrm": 1}, "compute_time_ms": 991.3},
+  "map_url": "http://localhost:8000/api/v1/route/map/?start=Chicago%2C+IL&finish=Denver%2C+CO",
+  "start":  {"query": "Chicago, IL", "latitude": 41.83705, "longitude": -87.68494, "source": "local_places"},
+  "finish": {"query": "Denver, CO",  "latitude": 39.76185, "longitude": -104.88111, "source": "local_places"},
   "assumptions": {"max_range_miles": 500.0, "miles_per_gallon": 10.0, "tank_capacity_gallons": 50.0, "...": "..."},
   "fuel_stops": [
     {
@@ -90,9 +92,7 @@ Response (shortened):
       "cost_usd": 35.71
     }
   ],
-  "route": {"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[-87.68489, 41.83706], "..."]}},
-  "meta": {"cached": false, "external_api_calls": 1, "external_api_calls_by_service": {"osrm": 1}, "compute_time_ms": 991.3},
-  "map_url": "http://localhost:8000/api/v1/route/map/?start=Chicago%2C+IL&finish=Denver%2C+CO"
+  "route": {"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[-87.68489, 41.83706], "..."]}}
 }
 ```
 
