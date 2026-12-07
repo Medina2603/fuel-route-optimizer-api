@@ -6,6 +6,8 @@ A Django REST API that takes a start and a finish location in the USA and return
 - the most cost-effective places to fuel up along it, for a truck with a **500-mile range**,
 - the total money spent on fuel, at **10 miles per gallon**.
 
+**Demo video:** https://www.loom.com/share/beb1bb59874a411bba0037f52e3c3279
+
 Fuel prices come from the provided list (`data/fuel-prices.csv`). Routing uses the free
 [OSRM](https://project-osrm.org/) API: **one external call per new trip, zero for a repeated one**.
 
